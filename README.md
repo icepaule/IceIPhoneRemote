@@ -1,5 +1,7 @@
 # IceIPhoneRemote
 
+![IceIPhoneRemote](docs/social/titel.png)
+
 Ein iPhone **sehen und bedienen** mit einem ESP32-S3 für wenige Euro: Der Rechner holt Screenshots vom iPhone-Bildschirm und schickt Maus- und Tastaturbefehle. Basis ist das Projekt [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent). Dessen BLE-Strecke zur iOS-App ist hier durch eine **TCP-Bridge** ersetzt, damit ein beliebiger Rechner (oder ein KI-Agent) das iPhone steuern kann, ohne App auf dem Telefon.
 
 > Getestet mit: iPhone 13 Pro (Lightning), iOS 27.0.1, ESP32-S3 N16R8 (8 MB PSRAM, 16 MB Flash), Arduino-ESP32 3.3.6.
